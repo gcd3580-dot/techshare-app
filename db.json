@@ -1,0 +1,25 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "title": "React Hooksの完全理解",
+      "content": "## 画面の状態と外部のデータ\n\nreact では、表示を切り替える値を状態として管理します。\n\n- useState で画面が覚えておく値を扱う\n- useEffect で API など外部の仕組みと同期する\n\n最初は、検索欄に入力すると記事が絞り込まれる例から試してみましょう。",
+      "author": "Tech Taro",
+      "createdAt": "2026-05-14"
+    },
+    {
+      "id": 2,
+      "title": "Tailwind CSSで爆速コーディング",
+      "content": "## 見た目をそろえる\n\n余白や文字サイズの決め方をそろえると、ページの見た目が整います。\n\n- まずはボタンとカードをそろえる\n- 次に、狭い画面でも読みやすいかを確かめる",
+      "author": "Front Engineer",
+      "createdAt": "2026-05-15"
+    },
+    {
+      "title": "投稿の練習（更新済み）",
+      "content": "## 今日できたこと\n- アプリを起動できた\n- 記事を開けた",
+      "author": "Tech Taro",
+      "createdAt": "2026-12-11",
+      "id": 3
+    }
+  ]
+}
