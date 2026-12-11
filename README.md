@@ -30,9 +30,11 @@
 
 最初の実習は、ArticleMeta.jsxの「作成日」を「投稿日」に変え、一覧と詳細の両方に反映されるかを確かめます。
 
-## 4. スクリーンショット
+## 4. 公開URL
 
-![記事一覧を表示したTechShare](docs/demo.png)
+- アプリ：https://techshare-app.vercel.app
+- API：https://techshare-api.onrender.com
+- ソースコード：https://github.com/gcd3580-dot/techshare-app    
 
 ## 5. ローカルでの起動手順
 
